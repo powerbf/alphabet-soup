@@ -713,41 +713,41 @@ Lives:  @arg@   Deaths: @arg@
 Leben:  @arg@   Tode: @arg@
 %%%%
 # fire resistance
-rFire   @pips@
-rFeuer  @pips@
+rFire   @any@
+rFeuer  @any@
 %%%%
 # cold resistance
-rCold   @pips@
-rKälte  @pips@
+rCold   @any@
+rKälte  @any@
 %%%%
 # negative energy resistance
-rNeg    @pips@
-rNeg    @pips@
+rNeg    @any@
+rNeg    @any@
 %%%%
 # poison resistance
-rPois   @pips@
-rGift   @pips@
+rPois   @any@
+rGift   @any@
 %%%%
 # electricity resistance
-rElec   @pips@
-rElek   @pips@
+rElec   @any@
+rElek   @any@
 %%%%
 # corrosion resistance
-rCorr   @pips@
-rKorr   @pips@
+rCorr   @any@
+rKorr   @any@
 %%%%
 # see invisible
-SInv    @pips@
-UnsS    @pips@
+SInv    @any@
+UnsS    @any@
 %%%%
 # will
-Will    @pips@
-Wille   @pips@
+Will    @any@
+Wille   @any@
 %%%%
 # stealth
 %%%%
-Stlth   @pips@
-Heiml   @pips@
+Stlth   @any@
+Heiml   @any@
 %%%%
 HPRegen @num1@.@num2@/turn
 TPRegen @num1@,@num2@/Runde
