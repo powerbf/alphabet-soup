@@ -38,3 +38,6 @@ formatted_string localise(const formatted_string& fs);
 
 // localise with specific context
 string localise_in_context(const string &context, const string &s);
+
+// localise string and preserve display width
+string fixed_width_localise(const string &s);

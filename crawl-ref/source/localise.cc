@@ -12,6 +12,7 @@
 #include "pattern.h"
 #include "options.h"
 #include "stringutil.h"
+#include "unicode.h"
 
 #include <algorithm>
 #include <map>
@@ -953,4 +954,14 @@ formatted_string localise(const formatted_string& fs)
         result.ops.push_back(op);
     }
     return result;
+}
+
+string fixed_width_localise(const string &s)
+{
+    if (!localisation_active())
+        return s;
+
+    int width = strwidth(s);
+    string result = localise(s);
+    return chop_string(s, width);
 }
