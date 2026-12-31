@@ -1054,6 +1054,9 @@ the skeleton
 the simulacrum
 
 %%%%
+the mannequin
+
+%%%%
 the small zombie
 
 %%%%
@@ -2125,6 +2128,9 @@ the @monster@ skeleton
 the @monster@ simulacrum
 
 %%%%
+the @monster@ mannequin
+
+%%%%
 
 # make sure adjective doesn't get treated as part of the base monster
 # (e.g. we want "the neutral skeleton of an orc", not "the skeleton of a neutral orc")
@@ -2138,6 +2144,9 @@ the neutral @monster@ skeleton
 the neutral @monster@ simulacrum
 
 %%%%
+the neutral @monster@ mannequin
+
+%%%%
 
 %%%%
 the non-hostile @monster@ zombie
@@ -2147,6 +2156,9 @@ the non-hostile @monster@ skeleton
 
 %%%%
 the non-hostile @monster@ simulacrum
+
+%%%%
+the non-hostile @monster@ mannequin
 
 %%%%
 
@@ -2160,6 +2172,9 @@ the Lernaean hydra skeleton
 
 %%%%
 the Lernaean hydra simulacrum
+
+%%%%
+the Lernaean hydra mannequin
 
 %%%%
 

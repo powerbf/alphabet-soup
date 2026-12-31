@@ -1054,6 +1054,9 @@
 @num@ simulacra
 
 %%%%
+@num@ mannequins
+
+%%%%
 @num@ small zombies
 
 %%%%
@@ -2032,6 +2035,9 @@
 
 %%%%
 @num@ @monster@ simulacra
+
+%%%%
+@num@ @monster@ mannequins
 
 %%%%
 

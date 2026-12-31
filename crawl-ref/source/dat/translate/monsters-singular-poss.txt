@@ -1054,6 +1054,9 @@ the skeleton's
 the simulacrum's
 
 %%%%
+the mannequin's
+
+%%%%
 the small zombie's
 
 %%%%
@@ -2118,6 +2121,9 @@ the @monster@ skeleton's
 the @monster@ simulacrum's
 
 %%%%
+the @monster@ mannequin's
+
+%%%%
 
 # irregular derived monsters
 
@@ -2129,6 +2135,9 @@ the Lernaean hydra skeleton's
 
 %%%%
 the Lernaean hydra simulacrum's
+
+%%%%
+the Lernaean hydra mannequin's
 
 %%%%
 
