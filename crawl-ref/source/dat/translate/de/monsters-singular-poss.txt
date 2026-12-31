@@ -1054,6 +1054,9 @@ des Skeletts
 the simulacrum's
 des Simulacrums
 %%%%
+the mannequin's
+der Gliederpuppe
+%%%%
 the small zombie's
 des kleinen Zombies
 %%%%
@@ -2118,6 +2121,9 @@ des Skeletts {gen}@a_monster@
 the @monster@ simulacrum's
 des Simulacrums {gen}@a_monster@
 %%%%
+the @monster@ mannequin's
+der Gliederpuppe {gen}@a_monster@
+%%%%
 
 # irregular derived monsters
 
@@ -2130,6 +2136,9 @@ des Skeletts der Lernäischen Hydra
 %%%%
 the Lernaean hydra simulacrum's
 des Simulacrums der Lernäischen Hydra
+%%%%
+the Lernaean hydra mannequin's
+der Gliederpuppe der Lernäischen Hydra
 %%%%
 
 ##################
