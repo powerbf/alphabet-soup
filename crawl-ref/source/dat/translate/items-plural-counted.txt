@@ -143,6 +143,9 @@
 @num@ scrolls of fog
 
 %%%%
+@num@ scrolls of frog
+
+%%%%
 @num@ scrolls of holy word
 
 %%%%
@@ -153,6 +156,9 @@
 
 %%%%
 @num@ scrolls of noise
+
+%%%%
+@num@ scrolls of plinking
 
 %%%%
 @num@ scrolls of poison
@@ -205,6 +211,9 @@
 @num@ potions of berserk rage
 
 %%%%
+@num@ potions of berserk sage
+
+%%%%
 @num@ potions of brilliance
 
 %%%%
@@ -218,6 +227,9 @@
 
 %%%%
 @num@ potions of enlightenment
+
+%%%%
+@num@ potions of expedience
 
 %%%%
 @num@ potions of experience
