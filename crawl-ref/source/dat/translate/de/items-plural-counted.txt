@@ -143,6 +143,9 @@
 @num@ scrolls of fog
 {pl}@num@ Schriftrollen des Nebels
 %%%%
+@num@ scrolls of frog
+{pl}@num@ Schriftrollen des Frosches
+%%%%
 @num@ scrolls of holy word
 {pl}@num@ Schriftrollen des heiligen Wortes
 %%%%
@@ -154,6 +157,9 @@
 %%%%
 @num@ scrolls of noise
 {pl}@num@ Schriftrollen des Lärms
+%%%%
+@num@ scrolls of plinking
+{pl}@num@ Schriftrollen des Herumschießens
 %%%%
 @num@ scrolls of poison
 {pl}@num@ Schriftrollen des Giftes
@@ -205,6 +211,9 @@
 @num@ potions of berserk rage
 {pl}@num@ Tränke der Berserkerwut
 %%%%
+@num@ potions of berserk sage
+{pl}@num@ Tränke der Weiserwut
+%%%%
 @num@ potions of brilliance
 {pl}@num@ Tränke der Brillanz
 %%%%
@@ -219,6 +228,9 @@
 %%%%
 @num@ potions of enlightenment
 {pl}@num@ Tränke der Erleuchtung
+%%%%
+@num@ potions of expedience
+{pl}@num@ Tränke der Zweckmäßigkeit
 %%%%
 @num@ potions of experience
 {pl}@num@ Tränke der Erfahrung

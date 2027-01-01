@@ -739,6 +739,9 @@ the scroll of fear
 the scroll of fog
 {f}die Schriftrolle des Nebels
 %%%%
+the scroll of frog
+{f}die Schriftrolle des Frosches
+%%%%
 the scroll of holy word
 {f}die Schriftrolle des heiligen Wortes
 %%%%
@@ -750,6 +753,9 @@ the scroll of immolation
 %%%%
 the scroll of noise
 {f}die Schriftrolle des Lärms
+%%%%
+the scroll of plinking
+{f}die Schriftrolle des Herumschießens
 %%%%
 the scroll of poison
 {f}die Schriftrolle des Giftes
@@ -801,6 +807,9 @@ the potion of attraction
 the potion of berserk rage
 {m}der Trank der Berserkerwut
 %%%%
+the potion of berserk sage
+{m}der Trank der Weiserwut
+%%%%
 the potion of brilliance
 {m}der Trank der Brillanz
 %%%%
@@ -815,6 +824,9 @@ the potion of degeneration
 %%%%
 the potion of enlightenment
 {m}der Trank der Erleuchtung
+%%%%
+the potion of expedience
+{m}der Trank der Zweckmäßigkeit
 %%%%
 the potion of experience
 {m}der Trank der Erfahrung
