@@ -1357,6 +1357,25 @@
 @num@ battlespheres
 
 %%%%
+@num@ chaos battleshapes
+
+%%%%
+@num@ battlepyramids
+
+%%%%
+@num@ battlecubes
+
+%%%%
+@num@ battleoctahedrons
+
+%%%%
+@num@ battledodecahedrons
+
+%%%%
+# should be bifrusta in English, but Crawl just adds -s
+@num@ battlebifrustums
+
+%%%%
 @num@ death cobs
 
 %%%%
