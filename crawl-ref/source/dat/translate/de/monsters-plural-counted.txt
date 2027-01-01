@@ -1054,6 +1054,9 @@
 @num@ simulacra
 {pl}@num@ Simulacra
 %%%%
+@num@ mannequins
+{pl}@num@ Gliederpuppen
+%%%%
 @num@ small zombies
 {pl}@num@ kleine Zombies
 %%%%
@@ -2033,6 +2036,9 @@
 %%%%
 @num@ @monster@ simulacra
 {pl}@num@ Simulacra {gen}@a_monster@
+%%%%
+@num@ @monster@ mannequins
+{pl}@num@ Gliederpuppen {gen}@a_monster@
 %%%%
 
 ##################

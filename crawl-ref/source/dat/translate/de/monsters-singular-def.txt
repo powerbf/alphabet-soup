@@ -1055,6 +1055,9 @@ the skeleton
 the simulacrum
 {n}das Simulacrum
 %%%%
+the mannequin
+{f}die Gliederpuppe
+%%%%
 the small zombie
 {m}der kleine Zombie
 %%%%
@@ -2126,6 +2129,9 @@ the @monster@ skeleton
 the @monster@ simulacrum
 {n}das Simulacrum {gen}@a_monster@
 %%%%
+the @monster@ mannequin
+{f}die Gliederpuppe {gen}@a_monster@
+%%%%
 
 # make sure adjective doesn't get treated as part of the base monster
 # (e.g. we want "the neutral skeleton of an orc", not "the skeleton of a neutral orc")
@@ -2139,6 +2145,9 @@ the neutral @monster@ skeleton
 the neutral @monster@ simulacrum
 {n}das neutrale Simulacrum {gen}@a_monster@
 %%%%
+the neutral @monster@ mannequin
+{f}die neutrale Gliederpuppe {gen}@a_monster@
+%%%%
 
 %%%%
 the non-hostile @monster@ zombie
@@ -2149,6 +2158,9 @@ the non-hostile @monster@ skeleton
 %%%%
 the non-hostile @monster@ simulacrum
 {n}das nicht feindliche Simulacrum {gen}@a_monster@
+%%%%
+the non-hostile @monster@ mannequin
+{f}die nicht feindliche Gliederpuppe {gen}@a_monster@
 %%%%
 
 # irregular derived monsters
@@ -2162,6 +2174,9 @@ the Lernaean hydra skeleton
 %%%%
 the Lernaean hydra simulacrum
 {n}das Simulacrum der Lernäischen Hydra
+%%%%
+the Lernaean hydra mannequin
+{f}die Gliederpuppe der Lernäischen Hydra
 %%%%
 
 ##################
