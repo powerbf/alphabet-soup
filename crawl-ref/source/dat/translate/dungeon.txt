@@ -17,7 +17,13 @@ Temple
 Orcish Mines
 
 %%%%
+Orc
+
+%%%%
 Elven Halls
+
+%%%%
+Elf
 
 %%%%
 Lair
@@ -108,6 +114,19 @@ Wizlab
 
 %%%%
 Desolation
+
+%%%%
+Necropolis
+
+%%%%
+Gulch
+
+%%%%
+# Xom's arena
+Arena?
+
+%%%%
+Crucible
 
 %%%%
 
@@ -259,6 +278,22 @@ a wizard's laboratory
 
 %%%%
 the Desolation of Salt
+
+%%%%
+the Necropolis
+
+%%%%
+a gutter gulch
+
+%%%%
+# Okawaru's Arena
+the Arena
+
+%%%%
+Xom's Arena of Wonders
+
+%%%%
+the Crucible of Flesh
 
 %%%%
 
