@@ -755,7 +755,7 @@ the scroll of noise
 {f}die Schriftrolle des Lärms
 %%%%
 the scroll of plinking
-{f}die Schriftrolle des Herumschießens
+{f}die Schriftrolle des Prasselns
 %%%%
 the scroll of poison
 {f}die Schriftrolle des Giftes
@@ -808,7 +808,7 @@ the potion of berserk rage
 {m}der Trank der Berserkerwut
 %%%%
 the potion of berserk sage
-{m}der Trank der Weiserwut
+{m}der Trank der Weisenwut
 %%%%
 the potion of brilliance
 {m}der Trank der Brillanz
@@ -826,7 +826,7 @@ the potion of enlightenment
 {m}der Trank der Erleuchtung
 %%%%
 the potion of expedience
-{m}der Trank der Zweckmäßigkeit
+{m}der Trank der Entfernung
 %%%%
 the potion of experience
 {m}der Trank der Erfahrung

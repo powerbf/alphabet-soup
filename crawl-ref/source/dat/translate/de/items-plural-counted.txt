@@ -159,7 +159,7 @@
 {pl}@num@ Schriftrollen des Lärms
 %%%%
 @num@ scrolls of plinking
-{pl}@num@ Schriftrollen des Herumschießens
+{pl}@num@ Schriftrollen des Prasselns
 %%%%
 @num@ scrolls of poison
 {pl}@num@ Schriftrollen des Giftes
@@ -212,7 +212,7 @@
 {pl}@num@ Tränke der Berserkerwut
 %%%%
 @num@ potions of berserk sage
-{pl}@num@ Tränke der Weiserwut
+{pl}@num@ Tränke der Weisenwut
 %%%%
 @num@ potions of brilliance
 {pl}@num@ Tränke der Brillanz
@@ -230,7 +230,7 @@
 {pl}@num@ Tränke der Erleuchtung
 %%%%
 @num@ potions of expedience
-{pl}@num@ Tränke der Zweckmäßigkeit
+{pl}@num@ Tränke der Entfernung
 %%%%
 @num@ potions of experience
 {pl}@num@ Tränke der Erfahrung
