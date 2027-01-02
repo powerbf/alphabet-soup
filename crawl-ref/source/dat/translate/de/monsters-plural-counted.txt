@@ -1357,6 +1357,25 @@
 @num@ battlespheres
 {pl}@num@ Gefechtssphären
 %%%%
+@num@ chaos battleshapes
+{pl}@num@ Chaosgefechtsformen
+%%%%
+@num@ battlepyramids
+{pl}@num@ Gefechtspyramiden
+%%%%
+@num@ battlecubes
+{pl}@num@ Gefechtswürfel
+%%%%
+@num@ battleoctahedrons
+{pl}@num@ Gefechtsoktaeder
+%%%%
+@num@ battledodecahedrons
+{pl}@num@ Gefechtsdodekaeder
+%%%%
+# should be bifrusta in English, but Crawl just adds -s
+@num@ battlebifrustums
+{pl}@num@ Gefechtsbifrusta
+%%%%
 @num@ death cobs
 {pl}@num@ Todeskolben
 %%%%

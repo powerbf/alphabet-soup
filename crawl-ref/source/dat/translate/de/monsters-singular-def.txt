@@ -1361,6 +1361,24 @@ the wretched star
 the battlesphere
 {f}die Gefechtssphäre
 %%%%
+the chaos battleshape
+{f}die Chaosgefechtsform
+%%%%
+the battlepyramid
+{f}die Gefechtspyramide
+%%%%
+the battlecube
+{m}der Gefechtswürfel
+%%%%
+the battleoctahedron
+{n}das Gefechtsoktaeder
+%%%%
+the battledodecahedron
+{n}das Gefechtsdodekaeder
+%%%%
+the battlebifrustum
+{n}das Gefechtsbifrustum
+%%%%
 the death cob
 {m}der Todeskolben
 %%%%

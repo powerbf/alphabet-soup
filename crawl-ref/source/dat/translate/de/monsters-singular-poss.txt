@@ -1360,6 +1360,24 @@ des elenden Sterns
 the battlesphere's
 {f}der Gefechtssphäre
 %%%%
+the chaos battleshape's
+{f}der Chaosgefechtsform
+%%%%
+the battlepyramid's
+{f}der Gefechtspyramide
+%%%%
+the battlecube's
+{m}des Gefechtswürfels
+%%%%
+the battleoctahedron's
+{n}des Gefechtsoktaeders
+%%%%
+the battledodecahedron's
+{n}des Gefechtsdodekaeders
+%%%%
+the battlebifrustum's
+{n}des Gefechtsbifrustums
+%%%%
 the death cob's
 des Todeskolbens
 %%%%
