@@ -443,7 +443,7 @@ def remove_conditionally_compiled_code(lines):
                 elif "defined(DEBUG" in line:
                     ignore = True
                     anti_ignore = False
-            elif "TAG_MAJOR_VERSION" in line:
+            elif "TAG_MAJOR_VERSION ==" in line:
                 ignore = True
                 anti_ignore = False
         elif line.startswith("#else"):
