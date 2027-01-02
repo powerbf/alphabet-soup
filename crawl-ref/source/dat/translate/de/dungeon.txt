@@ -17,8 +17,14 @@ Tempel
 Orcish Mines
 Orkische Minen
 %%%%
+Orc
+Ork
+%%%%
 Elven Halls
 Elfenhallen
+%%%%
+Elf
+Elf
 %%%%
 Lair
 Höhle
@@ -109,6 +115,19 @@ Labor
 %%%%
 Desolation
 Trostlosigkeit
+%%%%
+Necropolis
+Nekropole
+%%%%
+Gulch
+Rinne
+%%%%
+# Xom's arena
+Arena?
+Arena?
+%%%%
+Crucible
+Schmelztiegel
 %%%%
 
 # obsolete branches
@@ -260,6 +279,22 @@ a wizard's laboratory
 %%%%
 the Desolation of Salt
 {f}die Trostlosigkeit des Salzes
+%%%%
+the Necropolis
+{f}die Nekropole
+%%%%
+a gutter gulch
+{f}eine Abwassersturzrinne
+%%%%
+# Okawaru's Arena
+the Arena
+{f}die Arena
+%%%%
+Xom's Arena of Wonders
+{f}Xoms Arena der Wunder
+%%%%
+the Crucible of Flesh
+{m}der Schmelztiegel des Fleisches
 %%%%
 
 ##############################################
@@ -825,4 +860,20 @@ im Labor eines Zauberers
 %%%%
 in the Desolation of Salt
 in der Trostlosigkeit des Salzes
+%%%%
+in the necropolis
+in der Nekropole
+%%%%
+in a gutter gulch
+in einer Abwassersturzrinne
+%%%%
+# Okawaru's arena
+in the Arena
+in der Arena
+%%%%
+in xom's Arena of Wonders
+in Xoms Arena der Wunder
+%%%%
+in the Crucible of Flesh
+im Schmelztiegel des Fleisches
 %%%%

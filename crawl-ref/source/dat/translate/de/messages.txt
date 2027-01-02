@@ -1816,6 +1816,18 @@ Willkommen in der Hölle!
 Please enjoy your stay.
 Bitte genießt deinen Aufenthalt.
 %%%%
+An ancient malice corrodes your equipment.
+Eine uralte Bosheit korrodiert deine Ausrüstung.
+%%%%
+Your scrolls appear blurry in the acrid smoke.
+Deine Schriftrollen wirken in dem beißenden Rauch verschwommen.
+%%%%
+Your potions freeze solid in the terrible cold.
+In der schrecklichen Kälte gefrieren deine Tränke zu Eis.
+%%%%
+This decaying realm drains your will.
+Dieses verfallende Reich zehrt deinen Willen aus.
+%%%%
 Welcome to the Realm of Zot!
 Willkommen im Reich von Zot!
 %%%%
@@ -1860,6 +1872,21 @@ Du betrittst das Labor eines Zauberers!
 %%%%
 You enter a great desolation of salt!
 Du betrittst eine große Trostlosigkeit des Salzes!
+%%%%
+You enter Okawaru's Arena!
+Du betrittst die Arena von Okawaru!
+%%%%
+You are dragged down into the Crucible of Flesh!
+Du wirst hinab in den Schmelztiegel des Fleisches geworfen!
+%%%%
+You enter an ornate necropolis!
+Du betrittst eine kunstvolle Nekropole!
+%%%%
+You enter the Vaults' gutter gulch!
+Du betrittst die Abwassersturzrinne der Gewölbe!
+%%%%
+You are whisked away to a strange place.
+Du wirst an einen fremden Ort entführt.
 %%%%
 
 ##################
